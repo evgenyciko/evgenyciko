@@ -1,6 +1,6 @@
 # Hi, I'm Dion 👋
 
-I build **AI automations that save freelancers and small businesses hours every week** — no bloated software, just workflows that run on their own.
+I build **AI automations that save freelancers and small businesses hours every week**, no bloated software, just workflows that run on their own.
 
 ### 🔧 What I build
 - **n8n workflows**: connect Gmail, Telegram, Google Sheets, Notion, and AI into one automatic flow
