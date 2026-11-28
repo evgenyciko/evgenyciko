@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Dion 👋
 
-<!--
-**evgenyciko/evgenyciko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build **AI automations that save freelancers and small businesses hours every week** — no bloated software, just workflows that run on their own.
 
-Here are some ideas to get you started:
+### 🔧 What I build
+- **n8n workflows**: connect Gmail, Telegram, Google Sheets, Notion, and AI into one automatic flow
+- **AI bots**: Telegram bots that summarize, reply, and organize information
+- **Tools for freelancers**: proposal tracking, client follow-ups, and automatic invoices
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚧 Currently building
+A 30-day build challenge: n8n automations, AI bots, and a Chrome extension for freelancers.
+
+### 📂 Projects
+| Project | What it does | Demo |
+|---|---|---|
+| [AI Email Summary to Telegram](#) | Summarizes new emails with AI and sends a short digest to Telegram | Coming soon |
+| [Link Summarizer Bot](#) | Telegram bot that summarizes any article or YouTube link you send | Coming soon |
+| [Freelancer Proposal Tracker](#) | Tracks sent proposals and reminds you to follow up with clients | Coming soon |
+
+### 🧰 Tools I use
+n8n · OpenAI / Claude API · Telegram Bot API · Google Sheets · Cloudflare
+
+### 💼 Work with me
+Need a workflow automated? I set up n8n automations for freelancers and small teams.
+
+📫 dion.tkj3@gmail.com
