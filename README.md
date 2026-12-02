@@ -1,26 +1,25 @@
-# Hi, I'm Dion 👋
+### Hi, I'm Dion
 
-I build **AI automations that save freelancers and small businesses hours every week**, no bloated software, just workflows that run on their own.
+I help small teams run Google Workspace properly: email that lands in the inbox, clean admin setups, and scripts that take care of the boring bulk work.
 
-### 🔧 What I build
-- **n8n workflows**: connect Gmail, Telegram, Google Sheets, Notion, and AI into one automatic flow
-- **AI bots**: Telegram bots that summarize, reply, and organize information
-- **Tools for freelancers**: proposal tracking, client follow-ups, and automatic invoices
+**What I do**
 
-### 🚧 Currently building
-A 30-day build challenge: n8n automations, AI bots, and a Chrome extension for freelancers.
+- Fix emails going to spam by setting up SPF, DKIM and DMARC the right way
+- Add and verify domains in Google Workspace, including the DNS records in Cloudflare
+- Automate admin jobs with the Admin SDK: aliases, users and domains from a CSV file
+- Design HTML email signatures that work in Gmail and Outlook
 
-### 📂 Projects
-| Project | What it does | Demo |
-|---|---|---|
-| [AI Email Summary to Telegram](#) | Summarizes new emails with AI and sends a short digest to Telegram | Coming soon |
-| [Link Summarizer Bot](#) | Telegram bot that summarizes any article or YouTube link you send | Coming soon |
-| [Freelancer Proposal Tracker](#) | Tracks sent proposals and reminds you to follow up with clients | Coming soon |
+**Projects**
 
-### 🧰 Tools I use
-n8n · OpenAI / Claude API · Telegram Bot API · Google Sheets · Cloudflare
+| Project | What it does |
+|---|---|
+| [workspace-admin-toolkit](https://github.com/evgenyciko/workspace-admin-toolkit) | Simple menu to add and verify domains with Cloudflare DNS, check SPF/DKIM/DMARC, and clean up domains and aliases |
+| [workspace-bulk-alias-manager](https://github.com/evgenyciko/workspace-bulk-alias-manager) | Add or remove email aliases for many users at once from a CSV file, with a dry run first |
 
-### 💼 Work with me
-Need a workflow automated? I set up n8n automations for freelancers and small teams.
+**Tools**
 
-📫 dion.tkj3@gmail.com
+Node.js, Google Admin SDK, Gmail API, Cloudflare API, DNS, HTML email
+
+**Work with me**
+
+I take orders on Fiverr: [fiverr.com/yustinus30](https://www.fiverr.com/yustinus30)
